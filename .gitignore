@@ -6,3 +6,9 @@ dist/
 
 # pnpm
 .pnpm-store/
+
+# Environment files (包含数据库凭据, 不提交)
+.env
+.env.production
+.env.local
+.env.*.local

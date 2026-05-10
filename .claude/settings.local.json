@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm add *)",
+      "Bash(npx prisma *)",
+      "Bash(npx *)",
+      "Bash(curl *)",
+      "Bash(pnpm dev *)",
+      "Bash(taskkill *)",
+      "Bash(pnpm build *)",
+      "Bash(pnpm approve-builds *)",
+      "Bash(pnpm install *)",
+      "Bash(pnpm db:generate *)",
+      "Bash(New-Item *)",
+      "Bash(pnpm lint *)",
+      "Bash(pnpm db:push *)",
+      "Bash(DATABASE_URL=\"postgresql://lijinhao:NJU123456@localhost:5432/momento_dev?schema=public\" pnpm db:push *)"
+    ]
+  }
+}
